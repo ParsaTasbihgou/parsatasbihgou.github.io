@@ -62,6 +62,12 @@
     .note pre { overflow-x: auto; }
     .note img { max-width: 100%; height: auto; }
   </style>
+  <script>
+  window.MathJax = {
+    tex: { inlineMath: { '[+]': [['$', '$']] } }
+  };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -81,28 +87,27 @@
       </div>
 
       <div class="notes">
-        <!-- <p class="empty">No notes published yet.</p> -->
-        <article class="note" id="Tensor cancellation">
+        <article class="note" id="tensor-cancellation">
             <time datetime="YYYY-MM-DD">28-11-2026</time>
-            <h2><a href="#your-note-title">Tensor product of unimodular hermitian modules do not cancel</a></h2>
+            <h2><a href="#tensor-cacellation">Tensor product of unimodular hermitian modules do not cancel</a></h2>
             <p>In the context of MIKE and more generally the module action, we work with positive definite 
               unimodular hermitian modules over imaginary quadratic orders. A question that has been bugging me 
               for some time -and I have asked around about it and I know it also bugs other people- is whether the 
               tensor product of two such modules can cancel out and become the trivial rank-4 module. It is not hard to see 
-              that such modules exist, for instance: R^2 tensor R^2 = R^4. Additionally, one can "twist" the trivial module 
-              with some invertible ideal a and the a^-1, and the tensor of these two modules clearly cancel out to the 
+              that such modules exist, for instance: $R^2 \otimes R^2 = R^4$. Additionally, one can "twist" the trivial module 
+              with some invertible ideal $\mathfrak{a}$ and the $\mathfrak{a}^{-1}$, and the tensor of these two modules clearly cancel out to the 
               trivial module. <br>
               The remaining question is whether this these twistings of the trivial module are the only pairs of modules that 
               tensor to the trivial module. This quesion is of particular importance as it relates to the security of MIKE 
               and potential for other protocols using the R-module action.<br>
               An imidiate observation is that for two hermitian modules to tensor to the trivial module, their pure module 
               structure must respect this condition, therefore they must have inverse Steinitz class. A natural candidate 
-              for the "pseudo-inverse" of a hermitian module M is its R-linear dual M* = Hom_R(M, R). It always has the inverse Steinitz class 
-              and is uniquely associated to every module. It's an standard observation that M tensor M* = End_R(M) 
+              for the "pseudo-inverse" of a hermitian module M is its R-linear dual $M^* = Hom_R(M, R)$. It always has the inverse Steinitz class 
+              and is uniquely associated to every hermitian module. It's an standard observation that $M \otimes M^* = End_R(M)$ 
               as pure modules, and once we introduce the hermitian form, it induces the Rosati-trace form on the 
-              endomorphism ring i.e. H(X) = Tr(X^daggerX). For the tensor structure to be trivial this trace form must be 
+              endomorphism ring i.e. $H(X) = Tr(X^\dagger X)$. For the tensor structure to be trivial this trace form must be 
               diagonal, which in general it is not. So the tensor of a module and its R-linear dual is not trivial. <br>
-              In this post we use this idea of isomorphism between module tensors and Hom-objects to show that ideal-twists 
+              In this note we use this idea of isomorphism between module tensors and Hom-objects to show that ideal-twists 
               of the trivial module are the only modules that cancel out.
               
             </p>
