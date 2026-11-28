@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Notes · Parsa Tasbihgou</title>
+  <meta name="description" content="Working notes on cryptography, isogenies, and proof systems by Parsa Tasbihgou.">
+  <style>
+    :root {
+      --ink: #172e30;
+      --accent: #246558;
+      --muted: #465d5a;
+      --line: #cdd6ce;
+      --paper: #fafbf6;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    .wrap { width: min(1160px, 90%); margin: auto; }
+    a { color: var(--accent); text-underline-offset: .24em; }
+    a:focus-visible { outline: 3px solid #ad7229; outline-offset: 4px; }
+    .skip { position: absolute; top: -8em; }
+    .skip:focus { top: 1em; background: var(--paper); }
+
+    header, footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      padding: 1.45rem 0;
+    }
+
+    header { border-bottom: 1px solid var(--line); }
+    footer { border-top: 1px solid var(--line); }
+    nav { display: flex; gap: 1.6rem; flex-wrap: wrap; }
+    .brand { font: bold 1.25rem Georgia, serif; color: var(--ink); }
+    .brand, nav a:not([aria-current]) { text-decoration: none; }
+    .brand:hover, nav a:hover { text-decoration: underline; }
+
+    main { min-height: 62vh; }
+    .intro { padding: clamp(3rem, 7vw, 6rem) 0 2.5rem; }
+    h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+    h1 {
+      font-size: clamp(3rem, 7vw, 6.25rem);
+      letter-spacing: -.065em;
+      line-height: 1;
+      margin: 0 0 1.2rem;
+    }
+
+    h2 { font-size: clamp(1.6rem, 3vw, 2.4rem); margin: .4rem 0 1rem; }
+    p, li { line-height: 1.65; }
+    .intro p { color: var(--muted); font-size: 1.13rem; max-width: 38ch; }
+    .notes { border-top: 1px solid var(--line); padding: 1.6rem 0 3rem; }
+    .empty, time { color: var(--muted); }
+    time { font: .875rem ui-monospace, monospace; }
+    .note { max-width: 70ch; scroll-margin-top: 1.5rem; }
+    .note + .note { border-top: 1px solid var(--line); padding-top: 2rem; margin-top: 2rem; }
+    .note pre { overflow-x: auto; }
+    .note img { max-width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">Parsa Tasbihgou</a>
+      <nav aria-label="Main navigation">
+        <a href="./">Home</a>
+        <a href="blog.html" aria-current="page">Research Notes</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <div class="intro">
+        <h1>Research Notes</h1>
+        <p>Working notes on cryptography, isogenies, and proof systems. I use this space to write through open questions, small observations, and ideas I’m still working out.</p>
+      </div>
+
+      <div class="notes">
+        <p class="empty">No notes published yet.</p>
+
+        <!--
+          Add new notes above older ones. Remove the empty-state paragraph
+          when publishing the first note. Give each note a unique id so it
+          can be linked directly, for example blog.html#your-note-title.
+
+          <article class="note" id="your-note-title">
+            <time datetime="YYYY-MM-DD">Month Day, Year</time>
+            <h2><a href="#your-note-title">Your note title</a></h2>
+            <p>Your first paragraph.</p>
+            <p>Your next paragraph.</p>
+          </article>
+        -->
+      </div>
+    </main>
+
+    <footer><a href="./">Back to homepage</a></footer>
+  </div>
+</body>
+</html>
